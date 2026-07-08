@@ -1,0 +1,34 @@
+<ion-footer>
+  <ion-toolbar>
+    <ion-segment
+      value="{{ getActiveSegment() }}"
+      style="--background: transparent; --indicator-color: #202124"
+    >
+      <ion-segment-button
+        value="gastos"
+        (click)="menuAction('/inicio/mis-gastos', 'gastos')"
+      >
+        <ion-icon
+          [name]="router.url === '/inicio/mis-gastos' ? 'home' : 'home-outline'"
+          style="--color: #202124"
+        ></ion-icon>
+      </ion-segment-button>
+
+      <ion-segment-button
+        value="historial"
+        (click)="menuAction('/inicio/historial', 'historial')"
+      >
+        <ion-icon
+          [name]="
+            router.url === '/inicio/historial' ? 'search' : 'search-outline'
+          "
+          style="--color: #202124"
+        ></ion-icon>
+      </ion-segment-button>
+
+      <ion-segment-button value="youtube">
+        <ion-icon name="logo-youtube" color="danger"></ion-icon>
+      </ion-segment-button>
+    </ion-segment>
+  </ion-toolbar>
+</ion-footer>

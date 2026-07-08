@@ -1,0 +1,44 @@
+.login-background {
+  // --background: #f4f5f8; // O el color de fondo de la imagen.
+  max-width: 500px;
+
+  .login-header {
+    text-align: center;
+    margin-bottom: 30px;
+
+    h2 {
+      color: #222;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 18px;
+      font-weight: 500;
+      color: #606060;
+    }
+  }
+
+  .login-form {
+    padding: 0 10px;
+
+    .login-help-links {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 30px;
+
+      a {
+        color: #387ef5;
+        font-size: 1em;
+        margin: 5px 0;
+      }
+    }
+
+    ion-button {
+      --background: #202124;
+    }
+  }
+}
+.logo {
+  height: 80px;
+}

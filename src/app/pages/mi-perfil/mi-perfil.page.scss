@@ -1,0 +1,26 @@
+ion-header {
+  ion-toolbar {
+    --background: var(--main-color);
+    color: var(--white-color);
+    ion-title {
+      font-weight: bold;
+    }
+    ion-icon {
+      color: var(--white-color);
+    }
+  }
+}
+
+ion-button {
+  --box-shadow: none;
+  --border-radius: 10px;
+  --background: var(--main-color);
+}
+h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-left: 16px;
+}
+.custom-icon {
+  font-size: 24px;
+}

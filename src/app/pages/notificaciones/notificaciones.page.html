@@ -1,0 +1,38 @@
+
+<ion-header mode="ios" class="ion-no-border">
+  <ion-toolbar mode="md">
+   <ion-button slot="start" (click)="regresar()" fill="clear">
+    <ion-icon size="large" name="close-outline"></ion-icon>
+   </ion-button>
+   <ion-title>Notificaciones  <ion-badge style="margin-left: 0.5rem;"   color="danger" mode="ios">{{notificaciones.length}}</ion-badge></ion-title>
+
+
+  </ion-toolbar>
+
+ </ion-header>
+
+<ion-content class="custom-content">
+  <div class="empty-state" *ngIf="notificaciones.length === 0">
+    <ion-icon name="notifications-outline"></ion-icon>
+    <p>No hay notificaciones para mostrar</p>
+  </div>
+
+  <div class="card-list">
+    <div
+      class="card-item"
+      (click)="detalle(notificacion)" *ngFor="let notificacion of notificaciones">
+
+      <div class="card-content">
+        <div class="card-header">
+
+
+          <span class="card-name"> {{notificacion.titulo}}</span>
+          <ion-icon name="chevron-forward-outline" class="card-icon"></ion-icon>
+        </div>
+        <div class="card-number">
+          {{notificacion.fecha | date }}
+        </div>
+      </div>
+    </div>
+  </div>
+</ion-content>

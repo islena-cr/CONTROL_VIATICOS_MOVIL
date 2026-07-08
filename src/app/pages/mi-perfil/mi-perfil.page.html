@@ -1,0 +1,70 @@
+<ion-header mode="ios" class="ion-no-border">
+  <ion-toolbar mode="md">
+    <ion-button slot="start" (click)="regresar()" fill="clear">
+      <ion-icon size="large" name="close-outline"></ion-icon>
+    </ion-button>
+    <ion-title>Mi Perfil</ion-title>
+  </ion-toolbar>
+</ion-header>
+<ion-content>
+  <form id="form" #fUsuario="ngForm">
+    <ion-avatar
+      style="
+        display: block;
+        margin: 0 auto;
+        height: 14rem;
+        width: 14rem;
+        margin-top: 2rem;
+        margin-bottom: 1rem;
+      "
+    >
+      <img src="assets/icon/user.svg" />
+    </ion-avatar>
+
+    <h3>Datos personales</h3>
+     <ion-item>
+            <ion-label>Nombre</ion-label>
+
+            <ion-input
+              [readonly]="readonly"
+              name="nombre"
+              type="text"
+              ngModel="{{usuariosService.usuario.nombre |  titlecase }} {{usuariosService.usuario.apellido |  titlecase }}"
+            ></ion-input>
+          </ion-item>
+
+          <ion-item>
+            <ion-label>Sucursal</ion-label>
+
+            <ion-input
+              [readonly]="readonly"
+              name="centroCosto"
+              type="text"
+              ngModel="{{usuariosService.usuario.iD_SUCURSAL | sucursales }}"
+            ></ion-input>
+          </ion-item>
+ <ion-item>
+            <ion-label>Usuario</ion-label>
+
+            <ion-input
+              [readonly]="readonly"
+              name="usuario"
+              type="text"
+              ngModel="{{usuariosService.usuario.usuario }}"
+            ></ion-input>
+          </ion-item>
+             <ion-item>
+            <ion-label>Correo</ion-label>
+
+            <ion-input
+              [readonly]="readonly"
+              name="correo"
+              type="text"
+              label="Correo"
+              ngModel="{{usuariosService.usuario.correo}}"
+            ></ion-input>
+          </ion-item>
+
+  </form>
+</ion-content>
+

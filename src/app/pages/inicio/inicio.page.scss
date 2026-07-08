@@ -1,0 +1,59 @@
+ion-toolbar {
+  --background: #fff;
+}
+
+.logo {
+  height: 60px;
+}
+.split-pane-visible > .split-pane-side {
+  min-width: 100px !important;
+  max-width: 100px !important;
+  border: none;
+  background-color: #fff;
+  transition: all 0.25s ease-in;
+  --overflow: hidden;
+}
+.split-pane-visible > .expand-menu {
+  min-width: 240px !important;
+  max-width: 240px !important;
+  transition: all 0.25s ease-out;
+}
+
+ion-item {
+  width: 100%;
+  --background: transparent !important;
+}
+
+ion-menu.md ion-item ion-icon {
+  color: #202124;
+}
+
+ion-item:hover ion-label {
+  color: var(--ion-color-success);
+}
+ion-footer {
+  position: absolute;
+  bottom: 0;
+  ion-button {
+    margin-right: 1rem;
+  }
+}
+.no-scroll {
+  background-color: #fff;
+  --offset-bottom: auto !important;
+
+  --overflow: hidden;
+
+  overflow: auto;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+ion-label {
+  --color: #000;
+}
+ion-fab-button {
+  --box-shadow: none;
+}
